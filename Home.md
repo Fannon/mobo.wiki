@@ -1,8 +1,4 @@
-Learn how to use mobo
-=====================
-Please read the [[Getting Started]] wiki page to make yourself familiar with mobo.
-For a more detailed introduction, please read the [mobo paper](http://fannon.de/p/mobo-paper.pdf).
+In this wiki you'll find some minor tutorials and examples.
 
-Tutorial
-========
-TODO: A [[Tutorial]] on a example date model is planned. Keep updated!
+## Tutorials
+* Graph Explorer: [Use Gephi to layout the graph] (the _graph.gexf file).
